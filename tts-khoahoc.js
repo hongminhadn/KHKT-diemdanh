@@ -6,7 +6,7 @@ const KhoaHocTTS = (function () {
   // ================= CẤU HÌNH KẾT NỐI GAS =================
   const CONFIG = {
     // URL Web App Google Apps Script FOX-Lab
-    gasWebAppUrl:'https://script.google.com/macros/s/AKfycbyGGtvVG-dSPXcq7PR7GhrCEqcuIi8r92SVPr_IT6lzvmQiy-OKpO4sSNrovVv25GjSGA/exec',
+    gasWebAppUrl:'https://script.google.com/macros/s/AKfycbyRtZs7xyKbnAE5IAEY_Us7K8z3Dwon7Sa-U15ieM-3QzNfrYCOneiBamh0dnVvH_Aj9g/exec',
     voice:'vi-VN-Neural2-A', //'vi-VN-Neural2-A'(Giọng Nữ) hoặc'vi-VN-Neural2-D'(Giọng Nam)
     speakingRate: 1.0, // Tốc độ đọc (0.85 - 1.15)
     maxChunkChars: 900 // Độ dài tối đa mỗi đoạn gửi lên TTS

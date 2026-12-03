@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "build": "20261116-01",
+  "version": "1.4.2",
+  "build": "20261203-09",
   "forceUpdate": true,
-  "changelog": "Tối ưu nhận diện Face AI 128D, chống trùng lặp điểm danh và đồng bộ giờ server."
+  "changelog": "Phiên bản 1.4.2: Tự động lấy ngày tháng năm hiện tại (DD/MM/YYYY) trên toàn bộ cổng điểm danh, cảnh báo khung giờ, cấu hình lịch tuần, cache khởi động và xử lý chuyển ngày qua 00:00."
 }
